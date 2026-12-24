@@ -28,6 +28,7 @@ export const metadata: Metadata = {
   description:
     'AI-powered business diagnostic platform. Identify your company\'s real bottlenecks and unlock your next level of growth.',
   alternates: { canonical: SITE_URL },
+  manifest: `${SITE_URL}manifest.webmanifest`,
   openGraph: {
     title: 'MBS Advisory | Strategic Business Diagnostic',
     description: 'Identify your company\'s real bottlenecks in under 5 minutes.',
